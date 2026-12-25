@@ -60,26 +60,26 @@ layers:
   - MUTE
   - VOLUME DOWN
   - VOLUME UP
+  - HOME
   - PAGE UP
-  - PAGE DOWN
   - _
   - +
   - '{'
   - '}'
-  - F11
-  - F12
+  - \
+  - '`'
   - {t: ▽, type: trans}
   - Gui+Alt+L
   - Gui+Alt+P
   - Gui+Ctl+Sft+Y
-  - HOME
   - END
+  - PAGE DOWN
   - '-'
   - '='
   - '['
   - ']'
-  - {t: ▽, type: trans}
-  - PRINTSCREEN
+  - '|'
+  - '~'
   - LGUI
   - {type: held}
   - SPACE
@@ -100,27 +100,27 @@ layers:
   - )
   - DELETE
   - {t: ▽, type: trans}
-  - '1'
-  - '2'
-  - '3'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - HOME
   - PAGE UP
-  - PAGE DOWN
   - LEFT ARROW
   - DOWN ARROW
   - UP ARROW
   - RIGHT ARROW
-  - \
-  - '`'
+  - INSERT
+  - PRINTSCREEN
   - {t: ▽, type: trans}
-  - '4'
-  - '5'
-  - '6'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - END
+  - PAGE DOWN
   - HOME
   - END
-  - '-'
-  - '='
-  - '['
-  - ']'
+  - PAGE UP
+  - PAGE DOWN
   - '|'
   - '~'
   - LGUI
@@ -185,5 +185,5 @@ combos:
   k: '['
 - p: [31, 32]
   k: ']'
-- p: [24, 35]
-  k: CAPSLOCK
+- p: [26, 27]
+  k: LEFT ALT
